@@ -1,0 +1,4 @@
+.env
+vektor_deposu/
+__pycache__/
+*.csv

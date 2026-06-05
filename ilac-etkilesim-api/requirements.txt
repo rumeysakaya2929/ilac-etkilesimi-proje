@@ -1,0 +1,8 @@
+python-dotenv==1.2.2
+chromadb==1.5.8
+google-generativeai==0.8.6
+fastapi==0.136.1
+uvicorn==0.46.0
+pandas==2.3.3
+pydantic==2.12.5
+tqdm==4.67.3

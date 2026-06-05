@@ -25,6 +25,10 @@ vektor_deposu/
 *.pdf
 *.odt
 
+# Nested git metadata and duplicate nested repo folders
+**/.git
+ilac-etkilesim-api/ilac-etkilesim-api/
+
 # IDE / editor
 .vscode/
 .idea/
