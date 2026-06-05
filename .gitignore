@@ -1,0 +1,49 @@
+# Environment / secrets
+.env
+*.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.python-version
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+
+# Database, cache, logs, generated data
+vektor_deposu/
+*.sqlite3
+*.db
+*.log
+*.csv
+*.pdf
+*.odt
+
+# IDE / editor
+.vscode/
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Flutter / Dart
+**/.dart_tool/
+**/build/
+**/android/.gradle/
+**/ios/Flutter/Flutter.framework/
+**/ios/Flutter/Flutter.podspec
+**/ios/Pods/
+**/.packages
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# Misc
+*.swp
+*~
